@@ -4,7 +4,7 @@
 
 I like GNOME, but I missed a few settings and found it annoying to jump between GNOME Settings, separate extensions and other tools just to get my desktop the way I wanted it.
 
-<img height="260" alt="Screenshot From 2026-10-24 12-32-51" src="https://github.com/user-attachments/assets/b85dbcfc-1496-4c35-8964-1ef9249c3092" /> <img height="260" alt="Screenshot From 2026-10-24 12-32-59" src="https://github.com/user-attachments/assets/90eb7340-782e-452a-a492-ac3f34859382" />
+<img height="300" alt="Desktop-Settings-Appearance-001" src="https://github.com/user-attachments/assets/d8b6da34-d8d1-4fff-9ed2-89bd48043c04" /> <img height="260" alt="Screenshot From 2026-10-24 12-32-59" src="https://github.com/user-attachments/assets/90eb7340-782e-452a-a492-ac3f34859382" />
 
 
 That's why I started making **Desktop Settings** for myself. It's not meant to replace GNOME, just to bring useful options together and add a few things I felt were missing.
