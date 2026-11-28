@@ -18,6 +18,9 @@ That's why I started making **Desktop Settings** for myself. It's not meant to r
 - **Startup apps:** manage applications that start when you log in.
 - **Extensions:** find related GNOME extension settings in one place.
 
+<img height="350" alt="Desktop-005" src="https://github.com/user-attachments/assets/6106d30e-874e-41f7-ab1e-599d422b0dd1" />
+
+
 <img height="260" alt="Screenshot From 2026-10-24 12-35-12" src="https://github.com/user-attachments/assets/54fce70c-7012-4066-8828-0dbb8235fe58" /> <img height="260" alt="Screenshot From 2026-10-24 12-34-02" src="https://github.com/user-attachments/assets/18fe5d28-7150-4cae-b5a4-bab2d7e1d839" />
 
 
