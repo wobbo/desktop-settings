@@ -64,7 +64,7 @@ Other GNOME extensions used or referenced by this project include:
 
 These links point to the **original projects**. Not every extension is necessarily included in the Desktop Settings package. Thanks to the developers who made them possible.
 
-<img height="260" alt="Screenshot From 2026-10-24 12-33-28" src="https://github.com/user-attachments/assets/1406e9b8-a566-4036-8693-5c948fdf0f94" /> <img height="260" alt="Screenshot From 2026-10-24 12-35-17" src="https://github.com/user-attachments/assets/e357f106-2820-4e2d-b7d2-ad31ff834ef5" />
+<img height="260" alt="Screenshot From 2026-10-24 12-35-17" src="https://github.com/user-attachments/assets/e357f106-2820-4e2d-b7d2-ad31ff834ef5" />
 
 
 ## Just a hobby
@@ -73,6 +73,6 @@ This is **my own personal hobby project**, originally made for my GNOME setup on
 
 It's not an official GNOME application. I'm sharing it because maybe someone else has missed the same things too.
 
-<img height="260" alt="Screenshot From 2026-10-24 12-34-59" src="https://github.com/user-attachments/assets/b70fafcb-534d-4f53-8a2b-9458dfa6c678" /> <img height="260" alt="Screenshot From 2026-10-24 12-35-44" src="https://github.com/user-attachments/assets/93b6a635-1c5a-40d6-88e0-4ba3f52f52f2" />
+<img height="260" alt="Screenshot From 2026-10-24 12-35-44" src="https://github.com/user-attachments/assets/93b6a635-1c5a-40d6-88e0-4ba3f52f52f2" />
 
 
