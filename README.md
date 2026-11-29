@@ -5,7 +5,7 @@
 
 I like GNOME, but I missed a few settings and found it annoying to jump between GNOME Settings, separate extensions and other tools just to get my desktop the way I wanted it.
 
-<img height="300" alt="Desktop-Settings-Appearance-001" src="https://github.com/user-attachments/assets/d8b6da34-d8d1-4fff-9ed2-89bd48043c04" /> <img height="260" alt="Screenshot From 2026-10-24 12-32-59" src="https://github.com/user-attachments/assets/90eb7340-782e-452a-a492-ac3f34859382" />
+<img width="370" alt="Desktop-Settings-Appearance-001" src="https://github.com/user-attachments/assets/d8b6da34-d8d1-4fff-9ed2-89bd48043c04" /><img width="370" alt="Desktop-005" src="https://github.com/user-attachments/assets/ad30c2d7-38a3-4517-90a6-3538e96bcefa" />
 
 
 That's why I started making **Desktop Settings** for myself. It's not meant to replace GNOME, just to bring useful options together and add a few things I felt were missing.
@@ -19,10 +19,10 @@ That's why I started making **Desktop Settings** for myself. It's not meant to r
 - **Startup apps:** manage applications that start when you log in.
 - **Extensions:** find related GNOME extension settings in one place.
 
-<img height="400" alt="Desktop-005" src="https://github.com/user-attachments/assets/ad30c2d7-38a3-4517-90a6-3538e96bcefa" />
+
+<img width="370" alt="Windows-001" src="https://github.com/user-attachments/assets/30b4b685-ca54-4591-90ec-730e86123dfe" /><img width="370" alt="Top bar-001" src="https://github.com/user-attachments/assets/16252b92-5283-4fac-aa0e-955836c68e4c" />
 
 
-<img height="260" alt="Screenshot From 2026-10-24 12-35-12" src="https://github.com/user-attachments/assets/54fce70c-7012-4066-8828-0dbb8235fe58" /> <img height="260" alt="Screenshot From 2026-10-24 12-34-02" src="https://github.com/user-attachments/assets/18fe5d28-7150-4cae-b5a4-bab2d7e1d839" />
 
 
 ## Command-line options
