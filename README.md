@@ -5,7 +5,13 @@
 
 I like GNOME, but I missed a few settings and found it annoying to jump between GNOME Settings, separate extensions and other tools just to get my desktop the way I wanted it.
 
-<img width="370" alt="Desktop-Settings-Appearance-001" src="https://github.com/user-attachments/assets/d8b6da34-d8d1-4fff-9ed2-89bd48043c04" /><img width="370" alt="Desktop-005" src="https://github.com/user-attachments/assets/ad30c2d7-38a3-4517-90a6-3538e96bcefa" />
+
+
+<img width="370" alt="Appearance - original - 004" src="https://github.com/user-attachments/assets/c8191baa-f9a8-4926-920d-3ff1e3d812df" />
+
+
+
+
 
 
 That's why I started making **Desktop Settings** for myself. It's not meant to replace GNOME, just to bring useful options together and add a few things I felt were missing.
@@ -20,7 +26,10 @@ That's why I started making **Desktop Settings** for myself. It's not meant to r
 - **Extensions:** find related GNOME extension settings in one place.
 
 
-<img width="370" alt="Windows-001" src="https://github.com/user-attachments/assets/30b4b685-ca54-4591-90ec-730e86123dfe" /><img width="370" alt="Top bar-001" src="https://github.com/user-attachments/assets/16252b92-5283-4fac-aa0e-955836c68e4c" />
+<img width="370" alt="Windows - original - 002" src="https://github.com/user-attachments/assets/60182bd6-38c7-4e01-874e-a7548323e1cb" />
+<img width="370" alt="Top bar - original - 002" src="https://github.com/user-attachments/assets/300ffcb7-8b9b-4916-8752-18da2d85d5c3" />
+<img width="370" alt="Desktop - origional - 006" src="https://github.com/user-attachments/assets/d8e86438-9291-489a-bf55-e3364f61cc79" />
+<img width="370" alt="Application dock - original - 004" src="https://github.com/user-attachments/assets/7584f2e1-0e8d-4ec9-b29a-a88a6bbcd4ac" />
 
 
 
