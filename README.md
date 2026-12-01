@@ -131,4 +131,4 @@ For the Raspberry Pi, I also maintain a separate guide: [GUIDE: Install GNOME Ub
 
 Desktop Settings is an independent project and is not an official GNOME application. I continue to develop it as I use it myself. Feedback, suggestions and translation corrections are welcome through [GitHub Issues](https://github.com/wobbo/desktop-settings/issues).
 
-**[Ernst Lanser (wobbo)](https://github.com/wobbo)**
+**[Ernst Lanser](https://github.com/wobbo)**
