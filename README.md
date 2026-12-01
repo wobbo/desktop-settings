@@ -113,9 +113,6 @@ The other translations were created with the help of AI. As I only speak Dutch a
 
 Desktop Settings also includes a command-line interface intended for opening individual settings pages and applying default profiles, including system-wide defaults.
 
-<details>
-<summary>Command-line options and development status</summary>
-
 | Command | Purpose |
 | --- | --- |
 | `desktop-settings` | Open Desktop Settings. |
@@ -132,7 +129,6 @@ These commands were documented during development and have not all been verified
 
 The defaults commands modify user or system settings. They are listed for reference, not as a sequence to run.
 
-</details>
 
 ## About the project
 
