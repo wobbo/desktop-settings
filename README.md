@@ -1,18 +1,12 @@
 # Desktop Settings for GNOME
 
-*An independent desktop customisation project for GNOME.*
+Desktop Settings is a GTK4 and Libadwaita application that makes GNOME easier to customise. It brings appearance, desktop, dock, top bar, window, application and startup settings together in one place.
 
-Desktop Settings brings together a number of settings that are normally spread across GNOME Settings, GNOME Shell extensions and other applications.
-
-I've been using GNOME for years, mostly on Debian and Raspberry Pi OS. Although I really like GNOME, there are a few things I've always missed, especially some of the design and convenience of Ubuntu. I started developing Desktop Settings for my own use and gradually turned it into an application that I could share with others.
-
-With my background in design and technology, I wanted to make desktop customisation more visual and easier to understand, without having to read a lot of text or use the terminal for everyday settings.
+The interface follows the familiar design of GNOME Settings, with visual examples that adapt to light and dark styles and accent colours. Desktop Settings complements GNOME Settings rather than replacing it.
 
 <img width="370" alt="Desktop Settings – Appearance" src="https://github.com/user-attachments/assets/c8191baa-f9a8-4926-920d-3ff1e3d812df" />
 
-The application is built with **GTK4 and Libadwaita** and follows the familiar design of GNOME Settings. The visual examples adapt to the light and dark styles and accent colours.
-
-The idea is not to replace GNOME Settings or change GNOME itself, but to complement it.
+Developed for Debian 13 Trixie with GNOME 48, including Raspberry Pi OS with GNOME, on ARM64 and AMD64.
 
 ## Download and installation
 
