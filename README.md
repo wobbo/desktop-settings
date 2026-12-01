@@ -66,13 +66,12 @@ For this part of the application, I've also developed my own GNOME Shell extensi
 
 There is also a settings button directly in Show Apps, and support for GNOME Fuzzy App Search makes it easier to find applications even when their names are not typed correctly.
 
+<img height="260" alt="Desktop Settings screenshot" src="https://github.com/user-attachments/assets/e357f106-2820-4e2d-b7d2-ad31ff834ef5" />
+
 ### System
 
 Manage applications and commands that run automatically when you log in. You can also create, edit and remove custom application shortcuts, including shortcuts created by Chrome and Chromium.
 
-## Screenshots
-
-<img height="260" alt="Desktop Settings screenshot" src="https://github.com/user-attachments/assets/e357f106-2820-4e2d-b7d2-ad31ff834ef5" />
 <img height="260" alt="Desktop Settings screenshot" src="https://github.com/user-attachments/assets/93b6a635-1c5a-40d6-88e0-4ba3f52f52f2" />
 
 ## GNOME Shell extensions
