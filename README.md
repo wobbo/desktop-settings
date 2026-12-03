@@ -18,12 +18,12 @@ Desktop Settings is available for:
 
 The application, supporting scripts and GNOME Shell extensions are distributed together in a single Debian package.
 
-**[Download Desktop Settings v1.0 (.deb)](https://github.com/wobbo/desktop-settings/releases/download/v1.0/desktop-settings_1.0_all.deb)**
+**[Download Desktop Settings v1.1 (.deb)](https://github.com/wobbo/desktop-settings/releases/download/v1.1/desktop-settings_1.1_all.deb)**
 
 Simply download the package and open it with GNOME Software (with local Debian package support) to install it. For those who prefer the terminal, the package can also be installed with APT from the download directory:
 
 ```bash
-sudo apt install ./desktop-settings_1.0_all.deb
+sudo apt install ./desktop-settings_1.1_all.deb
 ```
 
 [Releases](https://github.com/wobbo/desktop-settings/releases) · [Source code (v1.0)](https://github.com/wobbo/desktop-settings/releases/download/v1.0/desktop-settings-1.0-source.tar.gz)
